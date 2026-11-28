@@ -1,0 +1,15 @@
+# Exclude all build scripts and generator assets
+build/
+*.py
+*.pyc
+__pycache__/
+*.html
+previews/
+
+# Exclude external reference material
+HMUN+2026+Conference+Handbook.pdf
+
+# Exclude temporary files and logs
+*.log
+.system_generated/
+.user_uploaded/
