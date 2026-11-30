@@ -9,6 +9,9 @@ previews/
 # Exclude external reference material
 HMUN+2026+Conference+Handbook.pdf
 
+# Exclude source draft documents
+source_docs/
+
 # Exclude temporary files and logs
 *.log
 .system_generated/
